@@ -17,7 +17,7 @@ int main()
 {
     printf("My name is Vaidika acharya\n");
     printf("Roll no:- 87\n");
-    printf("size of union: %lu bytes\n", sizeof(Data));
-    printf("size of struct: %lu bytes\n", sizeof(D));
+    printf("size of union: %d bytes\n", sizeof(Data));
+    printf("size of struct: %d bytes\n", sizeof(D));
     return 0;
 }
